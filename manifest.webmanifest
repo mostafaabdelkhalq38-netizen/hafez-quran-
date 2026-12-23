@@ -1,0 +1,15 @@
+{
+  "name": "حافظ — التسميع الصوتي",
+  "short_name": "حافظ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#f6f4ee",
+  "theme_color": "#145a43",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
